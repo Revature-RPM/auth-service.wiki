@@ -3,3 +3,6 @@ Welcome to the auth-service wiki!
 The objective of the Auth Service is to handle all CRUD functionality for the user. It utilizes Spring Security to check if the user has a validation token in the header. If a token is present, they will be allowed to access this service. Otherwise, they will be given a '401 Unauthorized' status code. The controller of this service will contain all of the endpoints for updating, registering, and deleting users.
 # Embedded H2 Database
 The Auth Service contains an embedded H2 DB that holds all of the user information. The dependencies for this functionality are contained in the pom.xml. Any default users should be inserted into the database from the data.sql file located in the src/main/resources folder.
+# Exceptions
+* ### UserNotFoundException
+* * Used when trying to update or delete a user and the id does not match any id found in the H2 database
