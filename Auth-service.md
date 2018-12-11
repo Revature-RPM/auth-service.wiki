@@ -1,1 +1,3 @@
 Welcome to the auth-service wiki!
+# Objective
+The objective of the Auth Service is to handle all CRUD functionality for the user. It utilizes Spring Security to check if the user has a validation token in the header. If a token is present, they will be allowed to access this service. Otherwise, they will be given a '401 Unauthorized' status code. The controller of this service will contain all of the endpoints for updating, registering, and deleting users.
