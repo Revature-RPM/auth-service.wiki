@@ -4,5 +4,5 @@ The objective of the Auth Service is to handle all CRUD functionality for the us
 # Embedded H2 Database
 The Auth Service contains an embedded H2 DB that holds all of the user information. The dependencies for this functionality are contained in the pom.xml. Any default users should be inserted into the database from the data.sql file located in the src/main/resources folder.
 # Exceptions
-* ### UserNotFoundException
+### UserNotFoundException
 * Used when trying to update or delete a user and the id does not match any id found in the H2 database
