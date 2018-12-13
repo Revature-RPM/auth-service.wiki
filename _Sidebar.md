@@ -1,3 +1,3 @@
-* Home
-* Endpoints
-* Exceptions
+* [[Home|Home]]
+* [[Endpoints|Endpoints]]
+* [[Exceptions|Exceptions]]
