@@ -10,7 +10,7 @@ The following is a list of tasks that need to be completed, the items that are c
 - [x] Block endpoints according to user's role
 - [x] Create endpoints for finding, editing, creating, and deleting users (not admin)
 - [ ] Create endpoint for finding users by role (admin)
-- [ ] Create endpoint for changing role (admin)
+- [x] Create endpoint for changing role (admin)
 
 # Spring Security
 
