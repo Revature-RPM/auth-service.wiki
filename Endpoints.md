@@ -1,4 +1,4 @@
-Listed below are the available endpoints for the `auth-service`
+Listed below are the available endpoints for the `auth-service` as well as inputs, outputs, and exceptions
 
 # Login
  * **[POST] "/auth/login"**
