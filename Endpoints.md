@@ -154,6 +154,36 @@ Listed below are the available endpoints for the `auth-service` as well as input
 >             "role": String
 >         }
 
+# Update a User to ADMIN
+ * **[PUT] "/auth/users/id**
+ * needs to have a admin JWT
+### INPUT 
+>         {
+>             "id": Integer,
+>             "firstName": String,
+>             "lastName": String,
+>             "email": String,
+>             "username": String,
+>             "password": String,
+>             "role": String
+>         }
+### OUTPUT
+>         {
+>             "id": Integer,
+>             "firstName": String,
+>             "lastName": String,
+>             "email": String,
+>             "username": String,
+>             "password": String,
+>             "role": String
+>         }
+### EXCEPTIONS
+>         {
+>             404
+>             User with id: id, not found
+>             time 
+>         }
+
 # Delete a user 
  * **[DELETE] "/auth/users"**
  * needs a user JWT
