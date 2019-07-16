@@ -4,6 +4,8 @@ Welcome to the `auth-service` wiki!
 
 The objective of the `auth-service` is to handle all CRUD functionality for users of the RPM application. It utilizes Spring Security to check if the user has a valid JSON Web Token (JWT) in an HTTP Authorization header. If a valid JWT is present, they will be allowed to access this service. Otherwise, they will be given a `401 Unauthorized` status code. The controller of this service will contain all of the endpoints for updating, registering, and deleting users.
 
+# Complete and Incomplete Functionality
+
 The following is a list of tasks that need to be completed, the items that are checked have been completed:
 
 - [x] Block endpoints according to the user's authentication
