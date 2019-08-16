@@ -30,7 +30,7 @@ application based on the validity of the token during the request and the user's
 
 # Summary
 
-For a simplified overview of Spring Security, see this: [(link 1)](https://dzone.com/articles/spring-security-authentication) For the complete documentation, see this: [(link 2)](https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/)
+For a simplified overview of Spring Security, see this: [link 1](https://dzone.com/articles/spring-security-authentication) For the complete documentation, see this: [link 2](https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/)
 
 # Links
 1. [https://dzone.com/articles/spring-security-authentication](https://dzone.com/articles/spring-security-authentication)
