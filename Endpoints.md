@@ -154,7 +154,7 @@ Listed below are the available endpoints for the `auth-service` as well as input
 >             "role": String
 >         }
 
-# Update a User to ADMIN
+# Update User Role
  * **[PUT] "/auth/users/id**
  * needs to have a admin JWT
 ### INPUT 
